@@ -1,0 +1,33 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@feathersjs/authentication": "^5.0.34",
+    "@feathersjs/express": "^5.0.34",
+    "@feathersjs/feathers": "^5.0.34",
+    "@feathersjs/socketio": "^5.0.34",
+    "@mdi/font": "^7.4.47",
+    "ajv": "^8.17.1",
+    "ajv-errors": "^3.0.0",
+    "ajv-formats": "^3.0.1",
+    "chart.js": "^4.5.0",
+    "nuxt": "^3.18.0",
+    "sass": "^1.89.2",
+    "vite-plugin-vuetify": "^2.1.1",
+    "vue": "^3.5.18",
+    "vue-chartjs": "^5.3.2",
+    "vue-router": "^4.5.1",
+    "vuetify": "^3.9.2"
+  },
+  "devDependencies": {
+    "@types/ajv": "^0.0.5"
+  }
+}

@@ -1,0 +1,7 @@
+/* assets/styles/main.css */
+* {
+  font-family: 'Inter', sans-serif !important;
+}
+.custom-border .v-field__outline {
+  border-color: #000000 !important; /* black border */
+}
